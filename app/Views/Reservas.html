@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+    <h1>Reservas</h1><br>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Hoteles que ofrecemos e información extra</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+        <p>  &nbsp;&nbsp;&nbsp;  </p>
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>     
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <button type="button" class="btn btn-primary">Editar</button>
+    <button type="button" class="btn btn-danger">Eliminar</button>
+    <button type="button" class="btn btn-secondary">Crear</button>
+<p> &nbsp;&nbsp;&nbsp; </p>
+  </body>
+  <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        h1, h2 {
+            color: #2c3e50;
+        }
+        section {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #2980b9;
+        }
+        .reserva-card {
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            background-color: #ecf0f1;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <h2>Datos</h2>
+        <label>Hotel:
+            <select id="hotel">
+                <option>Hotel Casa Santo Domingo (Sacatepéquez)</option>
+                <option>Porta Hotel Antigua (Sacatepéquez)</option>
+                <option>Hostales del IRTRA (Retalhuleu)</option>
+                <option>Hotel Ipala Huehuetenango (Huehuetenango)</option>
+                <option>Hotel y Restaurante Casa Escondida (Izabal)</option>
+                <option>Hotel Hyatt Centric Guatemala City (Guatemala)</option>
+                <option>Hotel Westin Camino Real (Guatemala)</option>
+                <option>Hotel Casa Duranta (Cobán)</option>
+                <option>Hotel Boutique Panisté (Sacatepéquez)</option>
+                <option>Hotel San Buenaventura de Atitlán (Sololá)</option>
+                <option>Hotel Atitlán (Panajachel)</option>
+                <option>Hotel Museo Mayan Inn (Chichicastenango)</option>
+                <option>Hotel Rey K’Ich’E (Santa Cruz del Quiché)</option>
+                <option>La Chacra de Joel Hotel (Huehuetenango)</option>
+                <option>Grand Caporal Hotel (Chiquimula)</option>
+                <option>Finca Tatín Hotel (Izabal)</option>
+            </select>
+        </label>
+        <label>Fecha de Llegada:<input type="date" id="arrival"></label>
+        <label>Fecha de Salida:<input type="date" id="departure"></label>
+        <label>Tipo de Habitación:
+            <select id="roomType">
+                <option>Habitación Doble Estándar</option>
+                <option>Habitación Deluxe</option>
+                <option>Suite Junior</option>
+                <option>Habitación con vista al lago/montaña/jardín</option>
+                <option>Casa o Cabaña familiar</option>
+            </select>
+        </label>
+        <label>Estado de la Reserva:
+            <select id="status">
+                <option>Pendiente</option>
+                <option>Confirmada</option>
+                <option>Cancelada</option>
+            </select>
+        </label>
+        <label>Solicitudes Especiales:<textarea id="requests" rows="3"></textarea></label>
+        <label>Método de Pago:
+            <select id="payment">
+                <option>Tarjeta de crédito</option>
+                <option>Tarjeta de débito</option>
+                <option>Pago en línea</option>
+            </select>
+        </label>
+        <button onclick="guardarReserva()">Guardar Reserva</button>
+    </section>
+
+    <section>
+        <h2>Reservas Registradas</h2>
+        <div id="reservas"></div>
+    </section>
+
+    <script>
+        function guardarReserva() {
+            const reserva = {
+                hotel: document.getElementById('hotel').value,
+                llegada: document.getElementById('arrival').value,
+                salida: document.getElementById('departure').value,
+                habitacion: document.getElementById('roomType').value,
+                estado: document.getElementById('status').value,
+                solicitudes: document.getElementById('requests').value,
+                pago: document.getElementById('payment').value
+            };
+
+            const card = document.createElement('div');
+            card.className = 'reserva-card';
+            card.innerHTML = `<strong>${reserva.hotel}</strong><br>
+                Llegada: ${reserva.llegada} | Salida: ${reserva.salida}<br>
+                Habitación: ${reserva.habitacion} | Estado: ${reserva.estado}<br>
+                Solicitudes: ${reserva.solicitudes}<br>
+                Método de Pago: ${reserva.pago}<br>
+                <button onclick='modificarReserva(this)'>Modificar</button>
+                <button onclick='cancelarReserva(this)'>Cancelar</button>
+                <button onclick='generarRecibo("${reserva.hotel}", "${reserva.llegada}", "${reserva.salida}", "${reserva.habitacion}", "${reserva.pago}")'>Generar Recibo</button>`;
+
+            document.getElementById('reservas').appendChild(card);
+            alert('Reserva guardada exitosamente');
+        }
+
+        function modificarReserva(btn) {
+            alert('Función para modificar reserva (simulada)');
+        }
+
+        function cancelarReserva(btn) {
+            btn.parentElement.remove();
+            alert('Reserva cancelada');
+        }
+
+        function generarRecibo(hotel, llegada, salida, habitacion, pago) {
+            const recibo = `Reserva en ${hotel}\\nLlegada: ${llegada}\\nSalida: ${salida}\\nHabitación: ${habitacion}\\nPago: ${pago}`;
+            const blob = new Blob([recibo], { type: 'text/plain' });
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = 'recibo_reserva.txt';
+            link.click();
+        }
+    </script>
+</body>
+</html>
+ <!-- Footer -->
+    <footer class="text-center mt-5 mb-3">
+      <p>&copy; 2025 Gestión de Habitaciones | Desarrollado por Valery Nicole Tomás López</p>
+    </footer>
+  </div>
+</html>

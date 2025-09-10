@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+    <h1>Habitaciones</h1><br>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Ejemplos de Hoteles en varios departamentos</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+        <p>  &nbsp;&nbsp;&nbsp;  </p>
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>     
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <button type="button" class="btn btn-primary">Editar</button>
+    <button type="button" class="btn btn-danger">Eliminar</button>
+    <button type="button" class="btn btn-secondary">Crear</button>
+<p> &nbsp;&nbsp;&nbsp; </p>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Gestión de Habitaciones</title>
+</head>
+<body>
+  <div class="container mt-5">
+    <h1 class="text-center mb-4">Gestión de Habitaciones</h1>
+
+    <!-- Alta Verapaz -->
+    <div class="card mb-4">
+      <div class="card-header bg-success text-white">Alta Verapaz</div>
+      <div class="card-body">
+        <h5>Hotel Casa Duranta (Cobán)</h5>
+        <p><strong>Ubicación:</strong> Centro de Cobán, cerca de parques y servicios.</p>
+        <p><strong>Habitaciones:</strong> Individuales a familiares, baño privado, TV, Wi-Fi, parqueo.</p>
+        <p><strong>Servicios:</strong> Desayuno en jardín, cafetería, asistencia turística, caja fuerte.</p>
+        <p><strong>Opiniones:</strong> Valoración 8.6 – limpieza y ambiente tranquilo.</p>
+
+        <hr>
+        <h5>Hotel Boutique Panisté</h5>
+        <p><strong>Estilo:</strong> Boutique con piscina, spa y restaurante.</p>
+        <p><strong>Opiniones:</strong> Popular por su ambiente relajante y lujo sereno.</p>
+      </div>
+    </div>
+
+    <!-- Sacatepéquez -->
+    <div class="card mb-4">
+      <div class="card-header bg-primary text-white">Sacatepéquez</div>
+      <div class="card-body">
+        <h5>Porta Hotel Antigua</h5>
+        <p><strong>Ubicación:</strong> Antigua Guatemala, rodeado de jardines.</p>
+        <p><strong>Habitaciones:</strong> 77–110 habitaciones, estilo neocolonial.</p>
+        <p><strong>Servicios:</strong> Restaurante, spa Ceiba Porta.</p>
+        <p><strong>Opiniones:</strong> Valoración 8.8 – jardín, atención y comida.</p>
+
+        <hr>
+        <h5>Hotel Casa Santo Domingo</h5>
+        <p><strong>Ubicación:</strong> Antiguo convento, arquitectura barroca.</p>
+        <p><strong>Servicios:</strong> Museo, spa, piscina, restaurante.</p>
+        <p><strong>Opiniones:</strong> Valoración 8.9 – limpieza, confort y servicio.</p>
+      </div>
+    </div>
+
+    <!-- Petén -->
+<div class="card mb-4">
+  <div class="card-header bg-secondary text-white">Petén</div>
+  <div class="card-body">
+    <h5>Hacienda San Vicente</h5>
+    <p><strong>Ubicación:</strong> Carretera a San Francisco, km 480.</p>
+    <p><strong>Estilo:</strong> Hacienda colonial en entorno selvático.</p>
+    <p><strong>Opiniones:</strong> Valoración 7.0 – críticas por limpieza y mantenimiento, pero excelente para familias.</p>
+    <ul>
+      <li>“Polvo en los respaldos... olor a humedad...”</li>
+      <li>“Excepcional” para familias.</li>
+    </ul>
+
+    <hr>
+    <h5>Las Lagunas (o Bolontiku) – Lodge selvático</h5>
+    <p><strong>Ubicación:</strong> Junto al Lago Petén Itzá.</p>
+    <p><strong>Servicios:</strong> Lodges de madera, piscina frente a la laguna, restaurante, museo, excursiones.</p>
+    <p><strong>Opiniones:</strong> Muy popular entre familias por su entorno natural y actividades.</p>
+  </div>
+</div>
+
+<!-- Sololá -->
+<div class="card mb-4">
+  <div class="card-header bg-dark text-white">Sololá</div>
+  <div class="card-body">
+    <h5>Hotel San Buenaventura de Atitlán</h5>
+    <p><strong>Ubicación:</strong> Panajachel, rodeado de jardines y vistas al lago.</p>
+    <p><strong>Servicios:</strong> Playa privada, piscina.</p>
+    <p><strong>Opiniones:</strong> Valoración 8.4 – entorno natural y tranquilidad.</p>
+
+    <hr>
+    <h5>Reserva Natural Atitlán</h5>
+    <p><strong>Ubicación:</strong> Panajachel.</p>
+    <p><strong>Servicios:</strong> Playa privada, terraza, desayuno, jardín.</p>
+    <p><strong>Opiniones:</strong> Valoración 8.8 – ideal para contacto con la naturaleza y vistas al lago.</p>
+  </div>
+</div>
+   
+    <!-- Quiché -->
+<div class="card mb-4">
+  <div class="card-header bg-danger text-white">Quiché</div>
+  <div class="card-body">
+    <h5>Hotel Museo Mayan Inn (Chichicastenango)</h5>
+    <p><strong>Ubicación:</strong> Centro de Chichicastenango, cerca del mercado y la Capilla del Calvario.</p>
+    <p><strong>Servicios:</strong> Restaurante, desayuno, Wi-Fi, patio interior, parking sin asistencia.</p>
+    <p><strong>Opiniones:</strong> Muy popular por su ubicación y ambiente cultural.</p>
+
+    <hr>
+    <h5>Hotel Rey K'Ich'E (Santa Cruz del Quiché)</h5>
+    <p><strong>Servicios:</strong> Restaurante, Wi-Fi, recepción 24h, lavandería, salas de reuniones, TV LCD, parqueo, asistencia para excursiones.</p>
+    <p><strong>Opiniones:</strong> Mixtas – críticas por humedad y limpieza, elogios por espacios amplios y aviario con periquitos.</p>
+  </div>
+</div>
+
+<!-- Huehuetenango -->
+<div class="card mb-4">
+  <div class="card-header bg-light text-dark">Huehuetenango</div>
+  <div class="card-body">
+    <h5>Hotel Ipala Huehuetenango</h5>
+    <p><strong>Ubicación:</strong> Centro de Huehuetenango, con fácil acceso a comercios y transporte.</p>
+    <p><strong>Servicios:</strong> Wi-Fi gratuito, piscina, restaurante, estacionamiento, habitaciones con TV y aire acondicionado.</p>
+    <p><strong>Opiniones:</strong> Valoración 9.2 – limpieza, atención del personal y ambiente tranquilo. Ideal para negocios o familias.</p>
+
+    <hr>
+    <h5>La Chacra de Joel Hotel</h5>
+    <p><strong>Ubicación:</strong> A 15 minutos del centro, en entorno natural con jardines.</p>
+    <p><strong>Servicios:</strong> Wi-Fi, habitaciones dobles/triples, restaurante con desayuno típico, estacionamiento.</p>
+    <p><strong>Opiniones:</strong> Valoración 7.8 – ambiente colonial y atención amable. Algunas quejas por ventilación o ruido en eventos.</p>
+  </div>
+</div>
+
+<!-- Retalhuleu -->
+<div class="card mb-4">
+  <div class="card-header bg-success text-white">Retalhuleu</div>
+  <div class="card-body">
+    <h5>Hostales del IRTRA (San Martín Zapotitlán)</h5>
+    <p><strong>Ubicación:</strong> Dentro del complejo IRTRA, junto a Xetulul, Xocomil y Xejuyup.</p>
+    <p><strong>Servicios:</strong> Alojamientos tematizados, restaurantes, tiendas, tren interno, piscinas, spa, boliche, gimnasio, áreas verdes.</p>
+    <p><strong>Opiniones:</strong> Muy popular para familias. Puntuación 4.8/5 en Encuentra24.</p>
+
+    <hr>
+    <h5>Hotel La Colonia</h5>
+    <p><strong>Ubicación:</strong> Km 180.5, San Sebastián, a 5 min de IRTRA.</p>
+    <p><strong>Servicios:</strong> Piscina (incluye infantil), restaurante, bar, jardines, Wi-Fi, conserjería 24h, desayuno a la carta.</p>
+    <p><strong>Opiniones:</strong> Valoración 8.6 – limpieza, ubicación, comida y atención del personal.</p>
+  </div>
+</div>
+
+<!-- Chiquimula -->
+<div class="card mb-4">
+  <div class="card-header bg-primary text-white">Chiquimula</div>
+  <div class="card-body">
+    <h5>Grand Caporal Hotel</h5>
+    <p><strong>Ubicación:</strong> Carretera CA-10, km 173 hacia Esquipulas.</p>
+    <p><strong>Servicios:</strong> Varias piscinas, restaurante buffet, jardines, estacionamiento, habitaciones con aire acondicionado y Wi-Fi.</p>
+    <p><strong>Opiniones:</strong> Valoración promedio de 8/10 – instalaciones limpias y comida variada. Algunas críticas por aire acondicionado e insectos en época de calor.</p>
+
+    <hr>
+    <h5>Hotel Tikal Inn</h5>
+    <p><strong>Ubicación:</strong> Zona 2, Colonia Minerva, ciudad de Chiquimula.</p>
+    <p><strong>Servicios:</strong> Habitaciones familiares, aire acondicionado, Wi-Fi gratuito, restaurante, parqueo privado, desayuno incluido en paquetes.</p>
+    <p><strong>Opiniones:</strong> Cómodo y buena relación calidad-precio. Ideal para familias o viajeros en ruta hacia Esquipulas. Comentarios destacan ambiente sencillo pero acogedor.</p>
+  </div>
+</div>
+
+    <!-- Izabal -->
+    <div class="card mb-4">
+      <div class="card-header bg-info text-white">Izabal</div>
+      <div class="card-body">
+        <h5>Finca Tatin Hotel</h5>
+        <p><strong>Ubicación:</strong> A orillas del Río Dulce, rodeado de selva tropical.</p>
+        <p><strong>Servicios:</strong> Bungalows, sauna, spa, restaurante, gimnasio, hamacas sobre el río, lancha.</p>
+        <p><strong>Opiniones:</strong> Valoración 8.8 – naturaleza, comida, ambiente relajante.</p>
+
+        <hr>
+        <h5>Hotel y Restaurante Casa Escondida</h5>
+        <p><strong>Ubicación:</strong> Livingston, Izabal.</p>
+        <p><strong>Servicios:</strong> Piscina, comida garífuna, habitaciones con ventilador/AC, hamacas.</p>
+        <p><strong>Opiniones:</strong> Valoración 9.4 – vista al mar, atención, ideal para parejas.</p>
+      </div>
+    </div>
+
+    <!-- San Marcos -->
+    <div class="card mb-4">
+      <div class="card-header bg-warning text-dark">San Marcos</div>
+      <div class="card-body">
+        <h5>Hotel Jinava</h5>
+        <p><strong>Ubicación:</strong> Bahía tranquila en San Marcos La Laguna.</p>
+        <p><strong>Servicios:</strong> Hotel ecológico, restaurante, terraza con vistas, jardines.</p>
+        <p><strong>Opiniones:</strong> Valoración 7.5 – vista excelente, críticas por ruido y precios.</p>
+
+        <hr>
+        <h5>Posada Schumann</h5>
+        <p><strong>Ubicación:</strong> Centro de San Marcos La Laguna.</p>
+        <p><strong>Servicios:</strong> Cabañas, restaurante, terraza, hamacas, kayaks.</p>
+        <p><strong>Opiniones:</strong> Sencillo pero encantador, ideal para mochileros.</p>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center mt-5 mb-3">
+      <p>&copy; 2025 Gestión de Habitaciones | Desarrollado por Valery Nicole Tomás López</p>
+    </footer>
+  </div>
+</body>
+</html>
+</body>
+</html>
+  </body>
+</html>

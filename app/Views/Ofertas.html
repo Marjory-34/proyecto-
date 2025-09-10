@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+    <h1>Ofertas y Promociones</h1><br>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">¿Qué ofrecemos?</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+        <p>  &nbsp;&nbsp;&nbsp;  </p>
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <button type="button" class="btn btn-primary">Editar</button>
+    <button type="button" class="btn btn-danger">Eliminar</button>
+    <button type="button" class="btn btn-secondary">Crear</button>
+    <p> &nbsp;&nbsp;&nbsp; </p>
+  </body>
+  <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Promociones por Temporada</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f9f9f9;
+        }
+        h1, h2 {
+            color: #2c3e50;
+        }
+        section {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .hotel {
+            margin-bottom: 15px;
+            padding: 10px;
+            border-left: 4px solid #3498db;
+            background: #ecf0f1;
+        }
+        .region {
+            margin-top: 30px;
+        }
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        li {
+            margin-bottom: 5px;
+        }
+        .codigo {
+            font-weight: bold;
+            color: #ff0000;
+        }
+    </style>
+</head>
+<body>
+    <h1>Descuentos por Temporada</h1>
+
+    <section class="region">
+        <h2>Ciudad de Guatemala</h2>
+        <div class="hotel">
+            <strong>Hotel Hyatt Centric Guatemala City</strong><br>
+            Promoción: 15% de descuento en verano (junio–agosto).<br>
+            Beneficio: transporte gratuito al aeropuerto en estancias mayores a 3 noches.<br>
+            Código: <span class="codigo">HYATT_CITY15</span>
+        </div>
+        <div class="hotel">
+            <strong>Hotel Westin Camino Real</strong><br>
+            Promoción: 20% de descuento en Semana Santa y Fin de Año.<br>
+            Beneficio: desayuno buffet incluido durante toda la estadía.<br>
+            Código: <span class="codigo">WESTIN_LUX20</span>
+        </div>
+    </section>
+
+    <section class="region">
+        <h2>Alta Verapaz</h2>
+        <div class="hotel">
+            <strong>Hotel Casa Duranta (Cobán)</strong><br>
+            Promoción: 10% de descuento en temporada de verano (mayo–julio).<br>
+            Beneficio: un desayuno típico gratis por persona.<br>
+            Código: <span class="codigo">DURANTA_COBAN10</span>
+        </div>
+        <div class="hotel">
+            <strong>Hotel Boutique Panisté</strong><br>
+            Promoción: 15% de descuento en temporada de frío (noviembre–enero).<br>
+            Beneficio: acceso libre al spa y sauna.<br>
+            Código: <span class="codigo">PANISTE_SPA15</span>
+        </div>
+    </section>
+
+    <section class="region">
+        <h2>Sacatepéquez</h2>
+        <div class="hotel">
+            <strong>Porta Hotel Antigua</strong><br>
+            Promoción: 20% de descuento en temporada baja (septiembre–octubre).<br>
+            Beneficio: spa con 50% de descuento en masajes.<br>
+            Código: <span class="codigo">PORTA_ANTIGUA20</span>
+        </div>
+        <div class="hotel">
+            <strong>Hotel Casa Santo Domingo</strong><br>
+            Promoción: 15% de descuento en verano y feriados largos.<br>
+            Beneficio: entrada gratuita al museo interno del hotel.<br>
+            Código: <span class="codigo">SANTO_DOMINGO15</span>
+        </div>
+    </section>
+
+  </style>
+</head>
+<body>
+
+  <section class="region">
+    <h2>Petén</h2>
+    <div class="hotel">
+      <strong>Hacienda San Vicente</strong><br>
+      <p class="promo">Promoción: 10% de descuento en reservas mayores a 4 noches.</p>
+      <p class="code">Código: HACIENDA_PETEN10</p>
+      <p class="benefit">Beneficio adicional: un traslado gratuito al aeropuerto.</p>
+    </div>
+    <div class="hotel">
+      <strong>Las Lagunas (o Bolontiku) – Lodge selvático</strong><br>
+      <p class="promo">Promoción: 20% de descuento en temporada de lluvias (mayo–septiembre).</p>
+      <p class="code">Código: BOLONTIKU_SELVA20</p>
+      <p class="benefit">Beneficio adicional: tour guiado en lancha incluido.</p>
+    </div>
+  </section>
+
+  <section class="region">
+    <h2>Sololá</h2>
+    <div class="hotel">
+      <strong>Hotel San Buenaventura de Atitlán</strong><br>
+      <p class="promo">Promoción: 15% de descuento entre semana (lunes–jueves).</p>
+      <p class="code">Código: BUENAVENTURA15</p>
+      <p class="benefit">Beneficio adicional: desayuno continental incluido.</p>
+    </div>
+    <div class="hotel">
+      <strong>Hotel Atitlán (Panajachel)</strong><br>
+      <p class="promo">Promoción: 20% de descuento en estadías familiares durante el verano.</p>
+      <p class="code">Código: ATITLAN_VISTA20</p>
+      <p class="benefit">Beneficio adicional: bebida de cortesía al check-in.</p>
+    </div>
+  </section>
+
+  <section class="region">
+    <h2>Quiché</h2>
+    <div class="hotel">
+      <strong>Hotel Museo Mayan Inn (Chichicastenango)</strong><br>
+      <p class="promo">Promoción: 10% de descuento en temporada de mercado (jueves y domingos).</p>
+      <p class="code">Código: MAYAN_MARKET10</p>
+      <p class="benefit">Beneficio adicional: desayuno incluido.</p>
+    </div>
+    <div class="hotel">
+      <strong>Hotel Rey K'Ich'E (Santa Cruz del Quiché)</strong><br>
+      <p class="promo">Promoción: 15% de descuento en estadías mayores a 3 noches.</p>
+      <p class="code">Código: REY_KICHE15</p>
+      <p class="benefit">Beneficio adicional: transporte gratuito al centro del pueblo.</p>
+    </div>
+  </section>
+
+<style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    .region {
+      margin-bottom: 40px;
+    }
+    .region h2 {
+      color: #2980b9;
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 5px;
+    }
+    .hotel {
+      background-color: #fff;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .hotel h3 {
+      margin: 0;
+      color: #34495e;
+    }
+    .promo, .benefit, .code {
+      margin: 5px 0;
+    }
+    .code {
+      font-weight: bold;
+      color: #ff0000;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="region">
+    <h2>Huehuetenango</h2>
+    <div class="hotel">
+      <h3>Hotel Ipala Huehuetenango</h3>
+      <p class="promo">Promoción: 20% de descuento en temporada baja (junio–agosto).</p>
+      <p class="code">Código: IPALAHUE20</p>
+      <p class="benefit">Beneficio adicional: acceso gratuito a la piscina.</p>
+    </div>
+    <div class="hotel">
+      <h3>La Chacra de Joel Hotel</h3>
+      <p class="promo">Promoción: 15% de descuento en temporada navideña.</p>
+      <p class="code">Código: CHACRA_NAVIDAD15</p>
+      <p class="benefit">Beneficio adicional: café guatemalteco de bienvenida.</p>
+    </div>
+  </div>
+
+  <div class="region">
+    <h2>Retalhuleu</h2>
+    <div class="hotel">
+      <h3>Hostales del IRTRA (San Martín Zapotitlán)</h3>
+      <p class="promo">Promoción: Paquetes familiares con 25% de descuento en temporada escolar.</p>
+      <p class="code">Código: IRTRA_FAMILIA25</p>
+      <p class="benefit">Beneficio adicional: acceso completo a parques Xetulul y Xocomil.</p>
+    </div>
+    <div class="hotel">
+      <h3>Hotel La Colonia</h3>
+      <p class="promo">Promoción: 10% de descuento en reservas de grupos (+5 personas).</p>
+      <p class="code">Código: COLONIA_GRUPOS10</p>
+      <p class="benefit">Beneficio adicional: desayuno buffet gratis.</p>
+    </div>
+  </div>
+
+  <div class="region">
+    <h2>Chiquimula</h2>
+    <div class="hotel">
+      <h3>Grand Caporal Hotel</h3>
+      <p class="promo">Promoción: 15% de descuento en Semana Santa y Fiestas Patronales.</p>
+      <p class="code">Código: CAPORAL_FIESTA15</p>
+      <p class="benefit">Beneficio adicional: late check-out sin costo.</p>
+    </div>
+    <div class="hotel">
+      <h3>Hotel Tikal Inn</h3>
+      <p class="promo">Promoción: 20% de descuento en temporada baja (abril–junio).</p>
+      <p class="code">Código: TIKAL_RUINAS20</p>
+      <p class="benefit">Beneficio adicional: desayuno y parqueo incluidos.</p>
+    </div>
+  </div>
+
+  <div class="region">
+    <h2>Izabal</h2>
+    <div class="hotel">
+      <h3>Finca Tatin Hotel</h3>
+      <p class="promo">Promoción: 15% de descuento en reservas de más de 3 noches.</p>
+      <p class="code">Código: TATIN_SELVA15</p>
+      <p class="benefit">Beneficio adicional: transporte en lancha gratuito.</p>
+    </div>
+    <div class="hotel">
+      <h3>Hotel y Restaurante Casa Escondida</h3>
+      <p class="promo">Promoción: 20% de descuento en paquetes para parejas (San Valentín y verano).</p>
+      <p class="code">Código: ESCONDIDA_ROMANCE20</p>
+      <p class="benefit">Beneficio adicional: cena romántica incluida.</p>
+    </div>
+  </div>
+
+    <section class="region">
+        <h2>Programa de Lealtad</h2>
+        <ul>
+            <li>10% de descuento acumulativo después de 3 reservas.</li>
+            <li>Una noche gratis después de 5 estadías.</li>
+            <li>Acceso a códigos exclusivos vía correo.</li>
+        </ul>
+    </section>
+
+    <!-- Puedes seguir agregando más regiones y hoteles aquí -->
+</body>
+</html>
+ <!-- Footer -->
+    <footer class="text-center mt-5 mb-3">
+      <p>&copy; 2025 Gestión de Habitaciones | Desarrollado por Valery Nicole Tomás López</p>
+    </footer>
+  </div>
+  </body>
+</html>

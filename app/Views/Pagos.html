@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+    <h1>Pagos</h1><br>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Formas de Pago e información adicional</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+        <p>  &nbsp;&nbsp;&nbsp;  </p>
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <button type="button" class="btn btn-primary">Editar</button>
+    <button type="button" class="btn btn-danger">Eliminar</button>
+    <button type="button" class="btn btn-secondary">Crear</button>
+    <p> &nbsp;&nbsp;&nbsp; </p>
+  </body>
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Control de Pagos y Reportes Financieros</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        h1, h2 {
+            color: #2c3e50;
+        }
+        section {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #1e8449;
+        }
+        .report-card {
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            background-color: #ecf0f1;
+        }
+    </style>
+</head>
+<body>
+    <h1>Control de Pagos y Reportes Financieros</h1>
+
+    <section>
+        <h2>Pagos Recibidos y Pendientes</h2>
+        <p>Recibidos → Q5,200 (última semana)</p>
+        <p>Pendientes → Q1,450 (reservas con confirmación en espera)</p>
+    </section>
+
+    <section>
+        <h2>Generar Factura o Recibo</h2>
+        <label>Nombre del Cliente:<input type="text" id="cliente"></label>
+        <label>Monto:<input type="number" id="monto"></label>
+        <label>Tipo de Documento:
+            <select id="tipo">
+                <option>Recibo</option>
+                <option>Factura Electrónica</option>
+            </select>
+        </label>
+        <button onclick="generarDocumento()">Generar PDF</button>
+    </section>
+
+    <section>
+        <h2>Integración de Pagos</h2>
+        <p>Pasarelas de pago seguras disponibles:</p>
+        <ul>
+            <li>Tarjeta de crédito (Visa/MasterCard)</li>
+            <li>Tarjeta de débito</li>
+            <li>Pagos en línea seguros (con encriptación)</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Reportes Financieros</h2>
+        <label>Filtrar por Fecha:<input type="date" id="fecha"></label>
+        <label>Filtrar por Tipo de Habitación:
+            <select id="habitacion">
+                <option>Suites</option>
+                <option>Habitaciones estándar</option>
+                <option>Habitaciones familiares</option>
+            </select>
+        </label>
+        <label>Filtrar por Cliente:<input type="text" id="clienteReporte"></label>
+        <button onclick="generarReporte()">Generar Reporte</button>
+        <div id="reportes"></div>
+    </section>
+
+    <script>
+        function generarDocumento() {
+            const cliente = document.getElementById('cliente').value;
+            const monto = document.getElementById('monto').value;
+            const tipo = document.getElementById('tipo').value;
+            const contenido = `${tipo} para ${cliente}\\nMonto: Q${monto}`;
+            const blob = new Blob([contenido], { type: 'text/plain' });
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = `${tipo}_${cliente}.txt`;
+            link.click();
+        }
+
+        function generarReporte() {
+            const fecha = document.getElementById('fecha').value;
+            const habitacion = document.getElementById('habitacion').value;
+            const cliente = document.getElementById('clienteReporte').value;
+
+            let contenido = '<div class="report-card">';
+            if (fecha) {
+                contenido += `<strong>Reporte por Fecha (${fecha}):</strong><br>Hoy → Q2,560<br>Semana actual → Q12,300<br>Mes actual → Q48,000<br><br>`;
+            }
+            if (habitacion) {
+                contenido += `<strong>Reporte por Tipo de Habitación (${habitacion}):</strong><br>`;
+                if (habitacion === 'Suites') contenido += 'Suites → Q15,400<br>';
+                if (habitacion === 'Habitaciones estándar') contenido += 'Habitaciones estándar → Q8,900<br>';
+                if (habitacion === 'Habitaciones familiares') contenido += 'Habitaciones familiares → Q12,700<br>';
+                contenido += '<br>';
+            }
+            if (cliente) {
+                contenido += `<strong>Reporte por Cliente (${cliente}):</strong><br>Total Pagado → Q3,500<br>Pendiente → Q750<br>Reservas canceladas → Q0<br>`;
+            }
+            contenido += '</div>';
+            document.getElementById('reportes').innerHTML = contenido;
+        }
+    </script>
+</body>
+</html>
+ <!-- Footer -->
+    <footer class="text-center mt-5 mb-3">
+      <p>&copy; 2025 Gestión de Habitaciones | Desarrollado por Valery Nicole Tomás López</p>
+    </footer>
+  </div>
+  </body>
+</html>
