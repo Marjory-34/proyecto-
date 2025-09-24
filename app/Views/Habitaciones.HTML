@@ -223,4 +223,105 @@
 </body>
 </html>
   </body>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Gestión de Datos</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+    input[type="text"] { padding: 5px; margin-right: 10px; }
+    button { padding: 6px 12px; margin-right: 5px; }
+  </style>
+</head>
+<body>
+
+  <h2>Gestión de Clientes</h2>
+
+  <input type="text" id="nombre" placeholder="Nombre">
+  <input type="text" id="email" placeholder="Email">
+  <button onclick="agregar()">Agregar</button>
+  <button onclick="buscar()">Buscar</button>
+  <button onclick="editar()">Editar</button>
+  <button onclick="eliminar()">Eliminar</button>
+
+  <table id="tabla">
+    <thead>
+      <tr>
+        <th>Nombre</th>
+        <th>Email</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script>
+    let datos = [];
+    let indiceSeleccionado = -1;
+
+    function agregar() {
+      const nombre = document.getElementById('nombre').value;
+      const email = document.getElementById('email').value;
+      if (nombre && email) {
+        datos.push({ nombre, email });
+        limpiarCampos();
+        renderizarTabla();
+      }
+    }
+
+    function buscar() {
+      const nombre = document.getElementById('nombre').value.toLowerCase();
+      const resultado = datos.find((d, i) => d.nombre.toLowerCase() === nombre);
+      if (resultado) {
+        document.getElementById('email').value = resultado.email;
+        indiceSeleccionado = datos.indexOf(resultado);
+        alert("Cliente encontrado");
+      } else {
+        alert("Cliente no encontrado");
+      }
+    }
+
+    function editar() {
+      if (indiceSeleccionado >= 0) {
+        datos[indiceSeleccionado].nombre = document.getElementById('nombre').value;
+        datos[indiceSeleccionado].email = document.getElementById('email').value;
+        limpiarCampos();
+        renderizarTabla();
+        indiceSeleccionado = -1;
+      } else {
+        alert("Primero busca un cliente para editar");
+      }
+    }
+
+    function eliminar() {
+      if (indiceSeleccionado >= 0) {
+        datos.splice(indiceSeleccionado, 1);
+        limpiarCampos();
+        renderizarTabla();
+        indiceSeleccionado = -1;
+      } else {
+        alert("Primero busca un cliente para eliminar");
+      }
+    }
+
+    function renderizarTabla() {
+      const tbody = document.querySelector("#tabla tbody");
+      tbody.innerHTML = "";
+      datos.forEach((d, i) => {
+        const fila = document.createElement("tr");
+        fila.innerHTML = `<td>${d.nombre}</td><td>${d.email}</td>`;
+        tbody.appendChild(fila);
+      });
+    }
+
+    function limpiarCampos() {
+      document.getElementById('nombre').value = "";
+      document.getElementById('email').value = "";
+    }
+  </script>
+
+</body>
+</html>
 </html>
